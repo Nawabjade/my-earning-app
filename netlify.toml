@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[dev]
+  command = "npm run dev"
+  port = 9002
+  publish = ".next"
+  targetPort = 9002
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
